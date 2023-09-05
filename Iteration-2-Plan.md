@@ -9,6 +9,7 @@
     - Add new field of data, `end_date`
     - Add method that control publishing.
 - Redirect: Prevent user from navigating to poll detail page
+- CI/CD: Use git action to test code.
 - UI/UX: Improve UI and UX of polls and overall webpage.
 
 # Milestone
