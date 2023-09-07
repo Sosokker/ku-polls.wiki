@@ -2,6 +2,7 @@
 
 - Add some new features.
 - Implement unit tests for both existing and new features.
+- Error Handling: Implement code to handling some edge case error such as vote < 0.
 
 # Features
 
@@ -11,6 +12,7 @@
 - Redirect: Prevent user from navigating to poll detail page
 - CI/CD: Use git action to test code.
 - UI/UX: Improve UI and UX of polls and overall webpage.
+- Error Handling or vote system.
 
 # Milestone
 
