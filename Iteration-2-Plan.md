@@ -16,6 +16,14 @@
 
 # Milestone
 
+- View
+  - Redirect from home to polls page
+- Question Data Model
+  - Refine publish and end_date, add a way to check permission to vote and see on polls.
+- Add GitHub Action for automate unit test
+- UI/UX: Improve UI and UX by re-design and use CSS framework
+- Add some error handling methods such as check vote (must always be >= 0)
+
 ## Iteration 1
 - Achieving a functional Django poll website with the essential features mentioned above.
   1. Setup Database model of polls.
@@ -23,7 +31,11 @@
   3. Setup poll creation and modification
 
 ## Iteration 2
-- To be added
+- Achieving a functional Django poll website with the essential features mentioned above.
+  1. Refine Database model of polls.
+  2. Time unit test
+  3. Navigation improvement
+
 
 # Acceptance Criteria
 
