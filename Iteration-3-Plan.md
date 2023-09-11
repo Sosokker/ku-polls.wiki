@@ -1,5 +1,6 @@
 # Goal for the Iteration
 
+- Restructure the model/business logic. I will rely on domain model and UML diagram.
 - Add Authentication and User model.
 - Vote System will change due to Authentication System (1 Vote per User, etc.)
 - Write Testing for all important feature.
