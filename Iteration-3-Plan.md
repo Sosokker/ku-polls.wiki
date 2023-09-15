@@ -20,8 +20,12 @@
 - Search and Filter: User can go through all polls if need.
 
 # Milestone
-
-- To be added.
+1. Refine Database model of polls according to the domain model diagram.
+2. Add Authentication to website and refine voting mechanism base on Authentication
+3. Add new features
+   2.1 Trending Poll
+4. Add unit test for all important features such as views and models (Treding score)
+5. Improve some UI such as Sign Up + Sign in 
 
 ## Iteration 1
 - Achieving a functional Django poll website with the essential features mentioned above.
@@ -36,7 +40,12 @@
   3. Navigation improvement
 
 ## Iteration 3
-- To be added.
+1. Refine Database model of polls according to the domain model diagram.
+2. Add Authentication to website and refine voting mechanism base on Authentication
+3. Add new features
+   2.1 Trending Poll
+4. Add unit test for all important features such as views and models (Treding score)
+5. Improve some UI such as Sign Up + Sign in 
 
 # Acceptance Criteria
 
