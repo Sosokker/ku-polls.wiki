@@ -46,5 +46,5 @@ To be added
 
 # Acceptance Criteria
 
-- Implement those features
-- Unit test: Each features those may lead to bug must have unit test.
+- Code is easier to read and cleaner
+- Other can install and run on other OS.
