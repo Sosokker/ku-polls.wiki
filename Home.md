@@ -1,6 +1,6 @@
-# Welcome to the Ku Poll wiki!
+# Welcome to the KU Poll wiki!
 
-This is a wiki of Ku Poll project.
+This is a wiki of KU Poll project.
 
 # Roadmap
 - [Vision Statement](https://github.com/Sosokker/ku-polls/wiki/Vision-Statement)
