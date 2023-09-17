@@ -9,16 +9,21 @@ The objective of this iteration is to produce a good quality app that others can
 - Revise some polls question.
 - Finish some tasks that not done in Iteration 3
   - Tag system + Search System
-  - New Poll System if possible.
+  - User allow to create new poll if possible.
 
 # Features
 
 - Tag System.
 - Search System.
+- Authenticated User can create new poll.
 
 # Milestone
 
-To be added
+- Clean and Format code according to flake8
+- Add Installation Guide
+- Add new poll question
+- Add Tag and Search
+- Authenticate User can now create new polls.
 
 ## Iteration 1
 - Achieving a functional Django poll website with the essential features mentioned above.
@@ -42,9 +47,15 @@ To be added
 
 ## Iteration 4
 
-To be added
+1. Clean and Format code according to flake8
+2. Add Installation Guide
+3. Add new poll question
+4. Add Tag and Search
+5. Authenticate User can now create new polls.
+
 
 # Acceptance Criteria
 
+- Search + Tag + Poll Creation.
 - Code is easier to read and cleaner
 - Other can install and run on other OS.
